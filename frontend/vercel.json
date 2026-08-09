@@ -1,4 +1,9 @@
 {
   "outputDirectory": ".",
-  "buildCommand": false
+  "headers": [
+    {
+      "source": "/(.*).html",
+      "headers": [{ "key": "Cache-Control", "value": "no-cache" }]
+    }
+  ]
 }
